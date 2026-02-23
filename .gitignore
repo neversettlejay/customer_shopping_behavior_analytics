@@ -1,0 +1,10 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Power BI
+*.pbix.tmp
